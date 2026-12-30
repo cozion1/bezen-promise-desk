@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BEZEN Promise Desk: online demo</title>
+<link rel="stylesheet" href="../static/style.css">
+<style>
+.about{margin:18px 24px 0}
+.about ol{font-size:15px;margin-top:8px}
+.about p{margin:0 0 8px}
+select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;width:100%;background:var(--card);color:var(--ink)}
+label{font-size:14px;color:var(--mute)}
+@media(max-width:1000px){.about{margin:14px 14px 0}}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>BEZEN Promise Desk</h1><p id="sub"></p></div>
+  <div class="row flat"><button id="load">Start again</button><button id="clock">Demo: move the clock 3 days ahead</button></div>
+</header>
+<div class="clock" id="clockbar" hidden></div>
+<div class="card about">
+  <p><b>The agent's answers on this page were prepared in advance.</b> The agent worked on the messages below with the real AI model on 30 December 2026, and this page shows what it answered then. The model does not run here. Other parts of the program do run here, in your browser: they look for danger words, such as "smoke", in a message that you write, set the deadlines and keep the list of promises. What you write stays in your browser.</p>
+  <b>Try this. You play the shop's support worker, and then a customer:</b>
+  <ol>
+    <li>Choose the message from Maya Torres, whose kettle arrived with a cracked lid, and press "Approve this reply". The promise to send her a new kettle appears in the list, with a deadline.</li>
+    <li>Press "Demo: move the clock 3 days ahead". Nobody marked the promise as done, so it is now late.</li>
+    <li>Open "Write as a customer". Type the name Maya Torres, exactly like this, and the message "Where is my kettle?" Then press "Send to the shop". The agent does not promise again. It tells a person at the shop what the shop promised her.</li>
+    <li>In the same place, choose one of the 12 messages that we wrote for our second test of the agent, and send it. You see what the agent did with it in that test.</li>
+  </ol>
+  <p class="small" style="margin:8px 0 0">Promise Desk with a real AI model: <a href="https://github.com/cozion1/bezen-promise-desk">the code</a> and <a href="https://youtu.be/MnjsMsUYBac">a video (2:41)</a></p>
+</div>
+<div class="grid">
+  <section aria-label="Messages">
+    <h2>Messages from customers</h2>
+    <div id="list"></div>
+    <details class="card" id="write"><summary>Write as a customer</summary>
+      <div class="form">
+        <label for="pick">A message from our second test of the agent</label>
+        <select id="pick"><option value="">Choose a message, or write your own below</option></select>
+        <input id="who" placeholder="Customer's name" aria-label="Customer's name">
+        <textarea id="txt" placeholder="The customer's message" aria-label="Message"></textarea>
+        <button id="add" class="main">Send to the shop</button>
+      </div>
+    </details>
+  </section>
+  <main id="detail"></main>
+  <section aria-label="Promises"><h2>Promises we made to customers</h2><div id="promises"></div></section>
+</div>
+<script src="recorded.js"></script>
+<script src="browser_desk.js"></script>
+<script src="../static/desk.js"></script>
+</body>
+</html>
