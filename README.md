@@ -14,6 +14,10 @@ Promise Desk works differently:
 
 Built by Zion Cohen (BEZEN) with the help of Claude Code, for the Beyond Tomorrow Summit, Chapter 02. Track: Future of Work.
 
+## Try it online
+
+[Open the demo in your browser](https://cozion1.github.io/bezen-promise-desk/demo/). The agent's answers there were prepared in advance: it worked on the customers' messages with the real AI model on 30 December 2026, and the page shows what it answered then. The model does not run on that page. To let the model read new messages, run Promise Desk on your own computer, as described below under "Run it". There is also [a video of Promise Desk with the real model (2:41)](https://youtu.be/MnjsMsUYBac).
+
 ![Promise Desk after a person approved the reply to Maya. The promise of a new kettle is listed on the right with its deadline.](docs/2-promise-with-deadline.png)
 
 ## What Promise Desk does with five customers
