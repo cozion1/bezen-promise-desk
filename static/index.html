@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BEZEN Promise Desk</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div><h1>BEZEN Promise Desk</h1><p id="sub"></p></div>
+  <div class="row flat"><button id="load">Load the sample inbox</button><button id="clock">Demo: move the clock 3 days ahead</button></div>
+</header>
+<div class="clock" id="clockbar" hidden></div>
+<div class="grid">
+  <section aria-label="Messages">
+    <h2>Messages from customers</h2>
+    <div id="list"></div>
+    <details class="card" id="write"><summary>Write as a customer</summary>
+      <div class="form">
+        <input id="who" placeholder="Customer's name" aria-label="Customer's name">
+        <textarea id="txt" placeholder="The customer's message" aria-label="Message"></textarea>
+        <button id="add" class="main">Send to the shop</button>
+      </div>
+    </details>
+  </section>
+  <main id="detail"></main>
+  <section aria-label="Promises"><h2>Promises we made to customers</h2><div id="promises"></div></section>
+</div>
+<script src="/static/desk.js"></script>
+</body>
+</html>
